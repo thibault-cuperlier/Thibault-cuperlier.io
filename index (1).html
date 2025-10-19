@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page d'accueil</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav {
+            background-color: #444;
+            color: #fff;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 1rem;
+            text-decoration: none;
+        }
+        main {
+            padding: 2rem;
+        }
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 1rem;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+    <script src="https://apis.google.com/js/platform.js" async defer></script>
+    <meta name="google-signin-client_id" content="879339088204-asa97vlacr0odagc25giuku0vudlojt6.apps.googleusercontent.com">
+</head>
+<body>
+    <header>
+        <h1>Bienvenue sur notre site</h1>
+    </header>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="Untitled-1.html">Règle de Confidentialité</a>
+        <a href="Untitled1.html">Conditions d'utilisation</a>
+    </nav>
+    <main>
+        <p>Ceci est la page d'accueil de notre site web. Explorez nos différentes sections pour en savoir plus.</p>
+        <div class="g-signin2" data-onsuccess="onSignIn"></div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Notre Site Web</p>
+    </footer>
+    <script>
+        function onSignIn(googleUser) {
+            var profile = googleUser.getBasicProfile();
+            console.log('ID: ' + profile.getId());
+            console.log('Name: ' + profile.getName());
+            console.log('Image URL: ' + profile.getImageUrl());
+            console.log('Email: ' + profile.getEmail());
+        }
+    </script>
+</body>
+</html>
